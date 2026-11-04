@@ -93,13 +93,10 @@ Algoritmos-y-Estructuras-de-Datos/
 │   └── Snipping-Tool-Print-Job-AYED/
 ├── 10_Proyecto/
 │   └── Patinaje-AYED/
-├── 11_Evaluaciones_Integradoras/
-│   ├── Formato-de-Soluciones-DDYA/
-│   └── Parcial-Final-Practico-DDYA/
-└── Microcurriculo-DDYA.md
+└── 11_Evaluaciones_Integradoras/
+    ├── Formato-de-Soluciones-DDYA/
+    └── Parcial-Final-Practico-DDYA/
 ```
-
-El microcurrículo oficial de DDYA está en [Microcurriculo-DDYA.md](Microcurriculo-DDYA.md).
 
 ## Temas del curso
 
