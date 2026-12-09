@@ -27,5 +27,4 @@ Material del profesor, publicado con su autorización, solo enunciado y sin reso
 | Actividad | Tipo | Semestre |
 |---|---|---|
 | [Autoestudio Estrategia Incremental](Autoestudio-Estrategia-Incremental-DDYA) | Autoestudio | 2025-2 |
-| [Presentacion Estrategia Incremental](Presentacion-Estrategia-Incremental-DDYA) | Presentación de clase | 2026-2 |
 | [Taller Invariantes y Analisis Asintotico](Taller-Invariantes-y-Analisis-Asintotico-DDYA) | Taller | 2026-2 |

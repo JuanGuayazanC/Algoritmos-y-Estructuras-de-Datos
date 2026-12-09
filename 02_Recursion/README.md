@@ -29,4 +29,3 @@ Material del profesor, publicado con su autorización, solo enunciado y sin reso
 | Actividad | Tipo | Semestre |
 |---|---|---|
 | [Laboratorio Recursion](Laboratorio-Recursion-DDYA) | Laboratorio | 2026-2 |
-| [Presentacion Recursion](Presentacion-Recursion-DDYA) | Presentación de clase | 2026-2 |

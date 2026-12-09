@@ -27,4 +27,3 @@ Material del profesor, publicado con su autorización, solo enunciado y sin reso
 |---|---|---|
 | [Control de Lectura Montones](Control-de-Lectura-Montones-DDYA) | Control de lectura | 2026-2 |
 | [Laboratorio Montones Colas de Prioridad](Laboratorio-Montones-Colas-de-Prioridad-DDYA) | Laboratorio | 2026-2 |
-| [Presentacion Montones y Colas de Prioridad](Presentacion-Montones-y-Colas-de-Prioridad-DDYA) | Presentación de clase | 2026-2 |

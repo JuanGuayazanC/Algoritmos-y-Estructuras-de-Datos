@@ -31,13 +31,11 @@ Algoritmos-y-Estructuras-de-Datos/
 │   ├── Insertion-Sort-AYED/
 │   ├── Insertion-Sort-Descendente-AYED/
 │   ├── Insertion-Sort-Estrategia-Incremental-DDYA/
-│   ├── Presentacion-Estrategia-Incremental-DDYA/
 │   └── Taller-Invariantes-y-Analisis-Asintotico-DDYA/
 ├── 02_Recursion/
 │   ├── Busqueda-Binaria-Recursiva-DDYA/
 │   ├── Ejercicio-Recursion-Digitos-Pares-DDYA/
 │   ├── Laboratorio-Recursion-DDYA/
-│   ├── Presentacion-Recursion-DDYA/
 │   ├── Recursion-sobre-Arreglos-AYED/
 │   ├── Seleccion-Recursivo-DDYA/
 │   ├── Taller-Recursion-AYED/
@@ -47,50 +45,43 @@ Algoritmos-y-Estructuras-de-Datos/
 │   ├── Dividir-y-Conquistar-AYED/
 │   ├── Ejercicio-Teorema-Maestro-Contar-Mayores-DDYA/
 │   ├── Merge-Sort-vs-Insertion-Sort-DDYA/
-│   ├── Parcial-Divide-y-Venceras-AYED/
-│   └── Presentacion-Dividir-y-Conquistar-DDYA/
+│   └── Parcial-Divide-y-Venceras-AYED/
 ├── 04_Programacion_Dinamica/
 │   ├── Autoestudio-Programacion-Dinamica-DDYA/
 │   ├── Cut-Rod-Memorizado-DDYA/
 │   ├── Fibonacci-AYED/
 │   ├── Fibonacci-Memorizado-DDYA/
 │   ├── Laboratorio-Memorizacion-DDYA/
-│   ├── Power-Sum-Recursivo-y-Memorizado-AYED/
-│   └── Presentacion-Programacion-Dinamica-DDYA/
+│   └── Power-Sum-Recursivo-y-Memorizado-AYED/
 ├── 05_Estructuras_Lineales/
 │   ├── Autoestudio-Estructuras-Lineales-DDYA/
 │   ├── Control-Estructuras-Lineales-AYED/
-│   ├── Control-de-Lectura-Estructuras-Lineales-DDYA/
 │   ├── Laboratorio-Listas-Enlazadas-DDYA/
 │   ├── Lista-Enlazada-Basica-AYED/
 │   ├── Lista-Enlazada-con-Reversa-y-Union-AYED/
 │   ├── Listas-Pilas-y-Colas-Enlazadas-AYED/
 │   ├── Parcial-Estructuras-Enlazadas-AYED/
 │   ├── Parentesis-Balanceados-AYED/
-│   ├── Presentacion-Estructuras-Lineales-DDYA/
 │   └── Throwing-Cards-Away-AYED/
 ├── 06_Arboles/
 │   ├── Arbol-Binario-AYED/
 │   ├── Arboles-con-Rotacion-AYED/
 │   ├── Autoestudio-Arboles-DDYA/
 │   ├── Clase-Base-BinaryTree-DDYA/
-│   ├── Control-de-Lectura-Arboles-DDYA/
-│   └── Presentacion-Arboles-DDYA/
+│   └── Control-de-Lectura-Arboles-DDYA/
 ├── 07_Grafos/
 │   ├── Autoestudio-Caminos-Mas-Cortos-DDYA/
 │   ├── Autoestudio-Grafos-DDYA/
 │   ├── Bicoloring-AYED/
 │   ├── Ejercicio-Cableado-de-Oficinas-DDYA/
 │   ├── Grafos-Adyacencia-y-Recorridos-AYED/
-│   ├── Grafos-BFS-DFS-y-Bellman-Ford-AYED/
-│   └── Presentacion-Grafos-DDYA/
+│   └── Grafos-BFS-DFS-y-Bellman-Ford-AYED/
 ├── 08_Montones_y_Colas_de_Prioridad/
 │   ├── Control-de-Lectura-Montones-DDYA/
 │   ├── Ejercicio-Error-en-el-Monton-DDYA/
 │   ├── Heap-AYED/
 │   ├── Laboratorio-Montones-Colas-de-Prioridad-DDYA/
-│   ├── Montones-Binarios-AYED/
-│   └── Presentacion-Montones-y-Colas-de-Prioridad-DDYA/
+│   └── Montones-Binarios-AYED/
 ├── 09_Tablas_Hash_y_Conjuntos_Disyuntos/
 │   ├── Caracter-Frecuente-y-Palindromo-AYED/
 │   ├── Caracter-Mas-Frecuente-en-Cadena-AYED/
@@ -103,13 +94,8 @@ Algoritmos-y-Estructuras-de-Datos/
 ├── 10_Proyecto/
 │   └── Patinaje-AYED/
 ├── 11_Evaluaciones_Integradoras/
-│   ├── Arenas-Tercio-1-DDYA/
-│   ├── Arenas-Tercio-2-DDYA/
-│   ├── Arenas-Tercio-3-DDYA/
 │   ├── Formato-de-Soluciones-DDYA/
-│   ├── Parcial-Final-Practico-DDYA/
-│   ├── Preparcial-1-Teorico-DDYA/
-│   └── Preparcial-2-DDYA/
+│   └── Parcial-Final-Practico-DDYA/
 └── Microcurriculo-DDYA.md
 ```
 

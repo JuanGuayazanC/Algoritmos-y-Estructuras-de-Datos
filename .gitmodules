@@ -151,9 +151,6 @@
 [submodule "00_Fundamentos_y_Analisis/Insertion-Sort-Estrategia-Incremental-DDYA"]
 	path = 01_Analisis_y_Estrategia_Incremental/Insertion-Sort-Estrategia-Incremental-DDYA
 	url = https://github.com/JuanGuayazanC/Insertion-Sort-Estrategia-Incremental-DDYA.git
-[submodule "00_Fundamentos_y_Analisis/Presentacion-Estrategia-Incremental-DDYA"]
-	path = 01_Analisis_y_Estrategia_Incremental/Presentacion-Estrategia-Incremental-DDYA
-	url = https://github.com/JuanGuayazanC/Presentacion-Estrategia-Incremental-DDYA.git
 [submodule "00_Fundamentos_y_Analisis/Taller-Estructuras-Basicas-Python-DDYA"]
 	path = 00_Fundamentos_de_Programacion/Taller-Estructuras-Basicas-Python-DDYA
 	url = https://github.com/JuanGuayazanC/Taller-Estructuras-Basicas-Python-DDYA.git
@@ -172,9 +169,6 @@
 [submodule "01_Recursion/Laboratorio-Recursion-DDYA"]
 	path = 02_Recursion/Laboratorio-Recursion-DDYA
 	url = https://github.com/JuanGuayazanC/Laboratorio-Recursion-DDYA.git
-[submodule "01_Recursion/Presentacion-Recursion-DDYA"]
-	path = 02_Recursion/Presentacion-Recursion-DDYA
-	url = https://github.com/JuanGuayazanC/Presentacion-Recursion-DDYA.git
 [submodule "01_Recursion/Seleccion-Recursivo-DDYA"]
 	path = 02_Recursion/Seleccion-Recursivo-DDYA
 	url = https://github.com/JuanGuayazanC/Seleccion-Recursivo-DDYA.git
@@ -184,9 +178,6 @@
 [submodule "02_Dividir_y_Conquistar/Merge-Sort-vs-Insertion-Sort-DDYA"]
 	path = 03_Dividir_y_Conquistar/Merge-Sort-vs-Insertion-Sort-DDYA
 	url = https://github.com/JuanGuayazanC/Merge-Sort-vs-Insertion-Sort-DDYA.git
-[submodule "02_Dividir_y_Conquistar/Presentacion-Dividir-y-Conquistar-DDYA"]
-	path = 03_Dividir_y_Conquistar/Presentacion-Dividir-y-Conquistar-DDYA
-	url = https://github.com/JuanGuayazanC/Presentacion-Dividir-y-Conquistar-DDYA.git
 [submodule "03_Programacion_Dinamica/Cut-Rod-Memorizado-DDYA"]
 	path = 04_Programacion_Dinamica/Cut-Rod-Memorizado-DDYA
 	url = https://github.com/JuanGuayazanC/Cut-Rod-Memorizado-DDYA.git
@@ -196,30 +187,15 @@
 [submodule "03_Programacion_Dinamica/Laboratorio-Memorizacion-DDYA"]
 	path = 04_Programacion_Dinamica/Laboratorio-Memorizacion-DDYA
 	url = https://github.com/JuanGuayazanC/Laboratorio-Memorizacion-DDYA.git
-[submodule "03_Programacion_Dinamica/Presentacion-Programacion-Dinamica-DDYA"]
-	path = 04_Programacion_Dinamica/Presentacion-Programacion-Dinamica-DDYA
-	url = https://github.com/JuanGuayazanC/Presentacion-Programacion-Dinamica-DDYA.git
-[submodule "04_Estructuras_Lineales/Control-de-Lectura-Estructuras-Lineales-DDYA"]
-	path = 05_Estructuras_Lineales/Control-de-Lectura-Estructuras-Lineales-DDYA
-	url = https://github.com/JuanGuayazanC/Control-de-Lectura-Estructuras-Lineales-DDYA.git
 [submodule "04_Estructuras_Lineales/Laboratorio-Listas-Enlazadas-DDYA"]
 	path = 05_Estructuras_Lineales/Laboratorio-Listas-Enlazadas-DDYA
 	url = https://github.com/JuanGuayazanC/Laboratorio-Listas-Enlazadas-DDYA.git
-[submodule "04_Estructuras_Lineales/Presentacion-Estructuras-Lineales-DDYA"]
-	path = 05_Estructuras_Lineales/Presentacion-Estructuras-Lineales-DDYA
-	url = https://github.com/JuanGuayazanC/Presentacion-Estructuras-Lineales-DDYA.git
 [submodule "05_Arboles/Clase-Base-BinaryTree-DDYA"]
 	path = 06_Arboles/Clase-Base-BinaryTree-DDYA
 	url = https://github.com/JuanGuayazanC/Clase-Base-BinaryTree-DDYA.git
 [submodule "05_Arboles/Control-de-Lectura-Arboles-DDYA"]
 	path = 06_Arboles/Control-de-Lectura-Arboles-DDYA
 	url = https://github.com/JuanGuayazanC/Control-de-Lectura-Arboles-DDYA.git
-[submodule "05_Arboles/Presentacion-Arboles-DDYA"]
-	path = 06_Arboles/Presentacion-Arboles-DDYA
-	url = https://github.com/JuanGuayazanC/Presentacion-Arboles-DDYA.git
-[submodule "06_Grafos/Presentacion-Grafos-DDYA"]
-	path = 07_Grafos/Presentacion-Grafos-DDYA
-	url = https://github.com/JuanGuayazanC/Presentacion-Grafos-DDYA.git
 [submodule "07_Montones_y_Colas_de_Prioridad/Control-de-Lectura-Montones-DDYA"]
 	path = 08_Montones_y_Colas_de_Prioridad/Control-de-Lectura-Montones-DDYA
 	url = https://github.com/JuanGuayazanC/Control-de-Lectura-Montones-DDYA.git
@@ -229,18 +205,9 @@
 [submodule "07_Montones_y_Colas_de_Prioridad/Laboratorio-Montones-Colas-de-Prioridad-DDYA"]
 	path = 08_Montones_y_Colas_de_Prioridad/Laboratorio-Montones-Colas-de-Prioridad-DDYA
 	url = https://github.com/JuanGuayazanC/Laboratorio-Montones-Colas-de-Prioridad-DDYA.git
-[submodule "07_Montones_y_Colas_de_Prioridad/Presentacion-Montones-y-Colas-de-Prioridad-DDYA"]
-	path = 08_Montones_y_Colas_de_Prioridad/Presentacion-Montones-y-Colas-de-Prioridad-DDYA
-	url = https://github.com/JuanGuayazanC/Presentacion-Montones-y-Colas-de-Prioridad-DDYA.git
 [submodule "08_Tablas_Hash_y_Conjuntos_Disyuntos/Control-de-Lectura-Tablas-Hash-y-Disyuntos-DDYA"]
 	path = 09_Tablas_Hash_y_Conjuntos_Disyuntos/Control-de-Lectura-Tablas-Hash-y-Disyuntos-DDYA
 	url = https://github.com/JuanGuayazanC/Control-de-Lectura-Tablas-Hash-y-Disyuntos-DDYA.git
-[submodule "10_Evaluaciones_Integradoras/Preparcial-1-Teorico-DDYA"]
-	path = 11_Evaluaciones_Integradoras/Preparcial-1-Teorico-DDYA
-	url = https://github.com/JuanGuayazanC/Preparcial-1-Teorico-DDYA.git
-[submodule "10_Evaluaciones_Integradoras/Preparcial-2-DDYA"]
-	path = 11_Evaluaciones_Integradoras/Preparcial-2-DDYA
-	url = https://github.com/JuanGuayazanC/Preparcial-2-DDYA.git
 [submodule "01_Analisis_y_Estrategia_Incremental/Autoestudio-Estrategia-Incremental-DDYA"]
 	path = 01_Analisis_y_Estrategia_Incremental/Autoestudio-Estrategia-Incremental-DDYA
 	url = https://github.com/JuanGuayazanC/Autoestudio-Estrategia-Incremental-DDYA.git
@@ -262,15 +229,6 @@
 [submodule "07_Grafos/Autoestudio-Caminos-Mas-Cortos-DDYA"]
 	path = 07_Grafos/Autoestudio-Caminos-Mas-Cortos-DDYA
 	url = https://github.com/JuanGuayazanC/Autoestudio-Caminos-Mas-Cortos-DDYA.git
-[submodule "11_Evaluaciones_Integradoras/Arenas-Tercio-1-DDYA"]
-	path = 11_Evaluaciones_Integradoras/Arenas-Tercio-1-DDYA
-	url = https://github.com/JuanGuayazanC/Arenas-Tercio-1-DDYA.git
-[submodule "11_Evaluaciones_Integradoras/Arenas-Tercio-2-DDYA"]
-	path = 11_Evaluaciones_Integradoras/Arenas-Tercio-2-DDYA
-	url = https://github.com/JuanGuayazanC/Arenas-Tercio-2-DDYA.git
-[submodule "11_Evaluaciones_Integradoras/Arenas-Tercio-3-DDYA"]
-	path = 11_Evaluaciones_Integradoras/Arenas-Tercio-3-DDYA
-	url = https://github.com/JuanGuayazanC/Arenas-Tercio-3-DDYA.git
 [submodule "00_Fundamentos_de_Programacion/Laboratorio-Introduccion-a-Jupyter-DDYA"]
 	path = 00_Fundamentos_de_Programacion/Laboratorio-Introduccion-a-Jupyter-DDYA
 	url = https://github.com/JuanGuayazanC/Laboratorio-Introduccion-a-Jupyter-DDYA.git
