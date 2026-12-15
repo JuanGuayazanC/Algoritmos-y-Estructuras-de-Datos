@@ -17,7 +17,7 @@ Ejercicios de refuerzo y ejemplos trabajados en clase.
 
 | Actividad | Tipo | Semestre |
 |---|---|---|
-| [Ejercicio Error en el Monton](Ejercicio-Error-en-el-Monton-DDYA) | Ejercicio de refuerzo | 2026-2 |
+| [Error en el Monton](Error-en-el-Monton-DDYA) | Ejercicio de refuerzo | 2026-2 |
 
 ## Enunciados y material del curso
 
@@ -25,5 +25,5 @@ Material del profesor, publicado con su autorización, solo enunciado y sin reso
 
 | Actividad | Tipo | Semestre |
 |---|---|---|
-| [Control de Lectura Montones](Control-de-Lectura-Montones-DDYA) | Control de lectura | 2026-2 |
+| [Monton Binario y Cola de Prioridad](Monton-Binario-y-Cola-de-Prioridad-DDYA) | Control de lectura | 2026-2 |
 | [Montones y Colas de Prioridad](Montones-y-Colas-de-Prioridad-DDYA) | Laboratorio | 2026-2 |

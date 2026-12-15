@@ -17,6 +17,6 @@ Material del profesor, publicado con su autorización, solo enunciado y sin reso
 
 | Actividad | Tipo | Semestre |
 |---|---|---|
-| [Autoestudio Arboles](Autoestudio-Arboles-DDYA) | Autoestudio | 2025-2 |
+| [Estructuras Jerarquicas Arboles](Estructuras-Jerarquicas-Arboles-DDYA) | Autoestudio | 2025-2 |
 | [Clase Base BinaryTree](Clase-Base-BinaryTree-DDYA) | Código base | 2026-2 |
-| [Control de Lectura Arboles](Control-de-Lectura-Arboles-DDYA) | Control de lectura | 2026-2 |
+| [Arboles Binarios](Arboles-Binarios-DDYA) | Control de lectura | 2026-2 |

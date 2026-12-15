@@ -9,7 +9,7 @@ Actividades del curso (cuando se llamaba AYED).
 | Actividad | Tipo | Semestre |
 |---|---|---|
 | [Dividir y Conquistar](Dividir-y-Conquistar-AYED) | Laboratorio | 2024-1 |
-| [Parcial Divide y Venceras](Parcial-Divide-y-Venceras-AYED) | Parcial | 2024-1 |
+| [Divide y Venceras](Divide-y-Venceras-AYED) | Parcial | 2024-1 |
 
 ## Ejercicios y material de repaso
 
@@ -17,7 +17,7 @@ Ejercicios de refuerzo y ejemplos trabajados en clase.
 
 | Actividad | Tipo | Semestre |
 |---|---|---|
-| [Ejercicio Teorema Maestro Contar Mayores](Ejercicio-Teorema-Maestro-Contar-Mayores-DDYA) | Ejercicio de refuerzo | 2026-2 |
+| [Teorema Maestro Contar Mayores](Teorema-Maestro-Contar-Mayores-DDYA) | Ejercicio de refuerzo | 2026-2 |
 | [Merge Sort vs Insertion Sort](Merge-Sort-vs-Insertion-Sort-DDYA) | Ejemplo de clase | 2026-2 |
 
 ## Enunciados y material del curso
@@ -26,4 +26,4 @@ Material del profesor, publicado con su autorización, solo enunciado y sin reso
 
 | Actividad | Tipo | Semestre |
 |---|---|---|
-| [Autoestudio Dividir y Conquistar](Autoestudio-Dividir-y-Conquistar-DDYA) | Autoestudio | 2025-2 |
+| [Dividir y Conquistar](Dividir-y-Conquistar-DDYA) | Autoestudio | 2025-2 |

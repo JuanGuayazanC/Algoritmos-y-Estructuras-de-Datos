@@ -12,7 +12,7 @@ Actividades del curso (cuando se llamaba AYED).
 | [Lista Enlazada Basica](Lista-Enlazada-Basica-AYED) | Arena | 2024-1 |
 | [Lista Enlazada con Reversa y Union](Lista-Enlazada-con-Reversa-y-Union-AYED) | Práctica en clase | 2024-1 |
 | [Listas Pilas y Colas Enlazadas](Listas-Pilas-y-Colas-Enlazadas-AYED) | Práctica en clase | 2024-1 |
-| [Parcial Estructuras Enlazadas](Parcial-Estructuras-Enlazadas-AYED) | Parcial | 2024-1 |
+| [Estructuras Enlazadas](Estructuras-Enlazadas-AYED) | Parcial | 2024-1 |
 | [Parentesis Balanceados](Parentesis-Balanceados-AYED) | Arena | 2024-1 |
 | [Throwing Cards Away](Throwing-Cards-Away-AYED) | Arena | 2024-1 |
 
@@ -22,5 +22,5 @@ Material del profesor, publicado con su autorización, solo enunciado y sin reso
 
 | Actividad | Tipo | Semestre |
 |---|---|---|
-| [Autoestudio Estructuras Lineales](Autoestudio-Estructuras-Lineales-DDYA) | Autoestudio | 2025-2 |
-| [Laboratorio Listas Enlazadas](Laboratorio-Listas-Enlazadas-DDYA) | Laboratorio | 2026-2 |
+| [Estructuras Lineales](Estructuras-Lineales-DDYA) | Autoestudio | 2025-2 |
+| [Listas Enlazadas](Listas-Enlazadas-DDYA) | Laboratorio | 2026-2 |

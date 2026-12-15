@@ -21,64 +21,64 @@ Algoritmos-y-Estructuras-de-Datos/
 │   ├── Decoding-the-Message-AYED/
 │   ├── Decoding-the-Message-Cascaron-DDYA/
 │   ├── Encapsulamiento-Estudiante-DDYA/
-│   ├── Laboratorio-Introduccion-a-Jupyter-DDYA/
+│   ├── Introduccion-a-Jupyter-DDYA/
 │   ├── Numeros-Primos-AYED/
-│   ├── Taller-Estructuras-Basicas-Python-DDYA/
-│   └── Taller-Programacion-Python-DDYA/
+│   ├── Estructuras-Basicas-Python-DDYA/
+│   └── Fundamentos-de-Python-DDYA/
 ├── 01_Analisis_y_Estrategia_Incremental/
 │   ├── Analisis-de-Complejidad-AYED/
-│   ├── Autoestudio-Estrategia-Incremental-DDYA/
+│   ├── Estrategia-Incremental-DDYA/
 │   ├── Insertion-Sort-AYED/
 │   ├── Insertion-Sort-Descendente-AYED/
 │   ├── Insertion-Sort-Estrategia-Incremental-DDYA/
-│   └── Taller-Invariantes-y-Analisis-Asintotico-DDYA/
+│   └── Invariantes-y-Analisis-Asintotico-DDYA/
 ├── 02_Recursion/
 │   ├── Busqueda-Binaria-Recursiva-DDYA/
-│   ├── Ejercicio-Recursion-Digitos-Pares-DDYA/
-│   ├── Laboratorio-Recursion-DDYA/
+│   ├── Digitos-Pares-Recursivo-DDYA/
+│   ├── Recursion-DDYA/
 │   ├── Recursion-sobre-Arreglos-AYED/
 │   ├── Seleccion-Recursivo-DDYA/
-│   ├── Taller-Recursion-AYED/
+│   ├── Recursion-AYED/
 │   └── The-Power-Sum-AYED/
 ├── 03_Dividir_y_Conquistar/
-│   ├── Autoestudio-Dividir-y-Conquistar-DDYA/
+│   ├── Dividir-y-Conquistar-DDYA/
 │   ├── Dividir-y-Conquistar-AYED/
-│   ├── Ejercicio-Teorema-Maestro-Contar-Mayores-DDYA/
+│   ├── Teorema-Maestro-Contar-Mayores-DDYA/
 │   ├── Merge-Sort-vs-Insertion-Sort-DDYA/
-│   └── Parcial-Divide-y-Venceras-AYED/
+│   └── Divide-y-Venceras-AYED/
 ├── 04_Programacion_Dinamica/
-│   ├── Autoestudio-Programacion-Dinamica-DDYA/
+│   ├── Programacion-Dinamica-DDYA/
 │   ├── Cut-Rod-Memorizado-DDYA/
 │   ├── Fibonacci-AYED/
 │   ├── Fibonacci-Memorizado-DDYA/
-│   ├── Laboratorio-Memorizacion-DDYA/
+│   ├── Memorizacion-DDYA/
 │   └── Power-Sum-Recursivo-y-Memorizado-AYED/
 ├── 05_Estructuras_Lineales/
-│   ├── Autoestudio-Estructuras-Lineales-DDYA/
+│   ├── Estructuras-Lineales-DDYA/
 │   ├── Control-Estructuras-Lineales-AYED/
-│   ├── Laboratorio-Listas-Enlazadas-DDYA/
+│   ├── Listas-Enlazadas-DDYA/
 │   ├── Lista-Enlazada-Basica-AYED/
 │   ├── Lista-Enlazada-con-Reversa-y-Union-AYED/
 │   ├── Listas-Pilas-y-Colas-Enlazadas-AYED/
-│   ├── Parcial-Estructuras-Enlazadas-AYED/
+│   ├── Estructuras-Enlazadas-AYED/
 │   ├── Parentesis-Balanceados-AYED/
 │   └── Throwing-Cards-Away-AYED/
 ├── 06_Arboles/
 │   ├── Arbol-Binario-AYED/
 │   ├── Arboles-con-Rotacion-AYED/
-│   ├── Autoestudio-Arboles-DDYA/
+│   ├── Estructuras-Jerarquicas-Arboles-DDYA/
 │   ├── Clase-Base-BinaryTree-DDYA/
-│   └── Control-de-Lectura-Arboles-DDYA/
+│   └── Arboles-Binarios-DDYA/
 ├── 07_Grafos/
-│   ├── Autoestudio-Caminos-Mas-Cortos-DDYA/
-│   ├── Autoestudio-Grafos-DDYA/
+│   ├── Caminos-Mas-Cortos-DDYA/
+│   ├── Grafos-DDYA/
 │   ├── Bicoloring-AYED/
-│   ├── Ejercicio-Cableado-de-Oficinas-DDYA/
+│   ├── Cableado-de-Oficinas-DDYA/
 │   ├── Grafos-Adyacencia-y-Recorridos-AYED/
 │   └── Grafos-BFS-DFS-y-Bellman-Ford-AYED/
 ├── 08_Montones_y_Colas_de_Prioridad/
-│   ├── Control-de-Lectura-Montones-DDYA/
-│   ├── Ejercicio-Error-en-el-Monton-DDYA/
+│   ├── Monton-Binario-y-Cola-de-Prioridad-DDYA/
+│   ├── Error-en-el-Monton-DDYA/
 │   ├── Heap-AYED/
 │   ├── Montones-y-Colas-de-Prioridad-DDYA/
 │   └── Montones-Binarios-AYED/
@@ -86,7 +86,7 @@ Algoritmos-y-Estructuras-de-Datos/
 │   ├── Caracter-Frecuente-y-Palindromo-AYED/
 │   ├── Caracter-Mas-Frecuente-en-Cadena-AYED/
 │   ├── Conexiones-AYED/
-│   ├── Control-de-Lectura-Tablas-Hash-y-Disyuntos-DDYA/
+│   ├── Tablas-Hash-y-Conjuntos-Disyuntos-DDYA/
 │   ├── Disjoint-Sets-AYED/
 │   ├── Hash-Tables-AYED/
 │   ├── HashTable-y-Disjuntos-AYED/
@@ -95,7 +95,7 @@ Algoritmos-y-Estructuras-de-Datos/
 │   └── Patinaje-AYED/
 └── 11_Evaluaciones_Integradoras/
     ├── Formato-de-Soluciones-DDYA/
-    └── Parcial-Final-Practico-DDYA/
+    └── Freckles-DDYA/
 ```
 
 ## Temas del curso

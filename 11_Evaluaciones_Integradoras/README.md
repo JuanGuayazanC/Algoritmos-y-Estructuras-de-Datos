@@ -9,4 +9,4 @@ Material del profesor, publicado con su autorización, solo enunciado y sin reso
 | Actividad | Tipo | Semestre |
 |---|---|---|
 | [Formato de Soluciones](Formato-de-Soluciones-DDYA) | Plantilla | 2025-2 |
-| [Parcial Final Practico](Parcial-Final-Practico-DDYA) | Parcial | 2025-2 |
+| [Freckles](Freckles-DDYA) | Parcial | 2025-2 |

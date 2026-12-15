@@ -22,4 +22,4 @@ Material del profesor, publicado con su autorización, solo enunciado y sin reso
 
 | Actividad | Tipo | Semestre |
 |---|---|---|
-| [Control de Lectura Tablas Hash y Disyuntos](Control-de-Lectura-Tablas-Hash-y-Disyuntos-DDYA) | Control de lectura | 2026-2 |
+| [Tablas Hash y Conjuntos Disyuntos](Tablas-Hash-y-Conjuntos-Disyuntos-DDYA) | Control de lectura | 2026-2 |

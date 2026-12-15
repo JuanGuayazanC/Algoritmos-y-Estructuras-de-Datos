@@ -28,6 +28,6 @@ Material del profesor, publicado con su autorización, solo enunciado y sin reso
 
 | Actividad | Tipo | Semestre |
 |---|---|---|
-| [Laboratorio Introduccion a Jupyter](Laboratorio-Introduccion-a-Jupyter-DDYA) | Laboratorio | 2025-2 |
-| [Taller Estructuras Basicas Python](Taller-Estructuras-Basicas-Python-DDYA) | Taller | 2026-2 |
-| [Taller Programacion Python](Taller-Programacion-Python-DDYA) | Taller | 2026-2 |
+| [Introduccion a Jupyter](Introduccion-a-Jupyter-DDYA) | Laboratorio | 2025-2 |
+| [Estructuras Basicas Python](Estructuras-Basicas-Python-DDYA) | Taller | 2026-2 |
+| [Fundamentos de Python](Fundamentos-de-Python-DDYA) | Taller | 2026-2 |

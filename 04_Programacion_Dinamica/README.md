@@ -26,5 +26,5 @@ Material del profesor, publicado con su autorización, solo enunciado y sin reso
 
 | Actividad | Tipo | Semestre |
 |---|---|---|
-| [Autoestudio Programacion Dinamica](Autoestudio-Programacion-Dinamica-DDYA) | Autoestudio | 2025-2 |
-| [Laboratorio Memorizacion](Laboratorio-Memorizacion-DDYA) | Laboratorio | 2026-2 |
+| [Programacion Dinamica](Programacion-Dinamica-DDYA) | Autoestudio | 2025-2 |
+| [Memorizacion](Memorizacion-DDYA) | Laboratorio | 2026-2 |

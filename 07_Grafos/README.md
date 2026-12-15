@@ -18,7 +18,7 @@ Ejercicios de refuerzo y ejemplos trabajados en clase.
 
 | Actividad | Tipo | Semestre |
 |---|---|---|
-| [Ejercicio Cableado de Oficinas](Ejercicio-Cableado-de-Oficinas-DDYA) | Ejercicio de refuerzo | 2026-2 |
+| [Cableado de Oficinas](Cableado-de-Oficinas-DDYA) | Ejercicio de refuerzo | 2026-2 |
 
 ## Enunciados y material del curso
 
@@ -26,5 +26,5 @@ Material del profesor, publicado con su autorización, solo enunciado y sin reso
 
 | Actividad | Tipo | Semestre |
 |---|---|---|
-| [Autoestudio Caminos Mas Cortos](Autoestudio-Caminos-Mas-Cortos-DDYA) | Autoestudio | 2025-2 |
-| [Autoestudio Grafos](Autoestudio-Grafos-DDYA) | Autoestudio | 2025-2 |
+| [Caminos Mas Cortos](Caminos-Mas-Cortos-DDYA) | Autoestudio | 2025-2 |
+| [Grafos](Grafos-DDYA) | Autoestudio | 2025-2 |
