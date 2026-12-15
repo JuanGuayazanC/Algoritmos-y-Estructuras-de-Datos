@@ -202,9 +202,9 @@
 [submodule "07_Montones_y_Colas_de_Prioridad/Ejercicio-Error-en-el-Monton-DDYA"]
 	path = 08_Montones_y_Colas_de_Prioridad/Ejercicio-Error-en-el-Monton-DDYA
 	url = https://github.com/JuanGuayazanC/Ejercicio-Error-en-el-Monton-DDYA.git
-[submodule "07_Montones_y_Colas_de_Prioridad/Laboratorio-Montones-Colas-de-Prioridad-DDYA"]
-	path = 08_Montones_y_Colas_de_Prioridad/Laboratorio-Montones-Colas-de-Prioridad-DDYA
-	url = https://github.com/JuanGuayazanC/Laboratorio-Montones-Colas-de-Prioridad-DDYA.git
+[submodule "08_Montones_y_Colas_de_Prioridad/Montones-y-Colas-de-Prioridad-DDYA"]
+	path = 08_Montones_y_Colas_de_Prioridad/Montones-y-Colas-de-Prioridad-DDYA
+	url = https://github.com/JuanGuayazanC/Montones-y-Colas-de-Prioridad-DDYA.git
 [submodule "08_Tablas_Hash_y_Conjuntos_Disyuntos/Control-de-Lectura-Tablas-Hash-y-Disyuntos-DDYA"]
 	path = 09_Tablas_Hash_y_Conjuntos_Disyuntos/Control-de-Lectura-Tablas-Hash-y-Disyuntos-DDYA
 	url = https://github.com/JuanGuayazanC/Control-de-Lectura-Tablas-Hash-y-Disyuntos-DDYA.git

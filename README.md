@@ -80,7 +80,7 @@ Algoritmos-y-Estructuras-de-Datos/
 │   ├── Control-de-Lectura-Montones-DDYA/
 │   ├── Ejercicio-Error-en-el-Monton-DDYA/
 │   ├── Heap-AYED/
-│   ├── Laboratorio-Montones-Colas-de-Prioridad-DDYA/
+│   ├── Montones-y-Colas-de-Prioridad-DDYA/
 │   └── Montones-Binarios-AYED/
 ├── 09_Tablas_Hash_y_Conjuntos_Disyuntos/
 │   ├── Caracter-Frecuente-y-Palindromo-AYED/
