@@ -6,12 +6,12 @@ Cada submódulo es un repositorio independiente con su propio historial de commi
 
 ## Autor
 
-SEBASTIÁN CAMILO MARTÍNEZ REYES (DDYA)  
+SEBASTIÁN CAMILO MARTÍNEZ REYES  
 * [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
 
-Algoritmos y Estructuras de Datos (AYED-1 LEC y AYED-101 LAB), 2024-1, como estudiante  
-Diseño de Datos y Algoritmos (DDYA), 2025-2 y 2026-2, como monitor  
-Decanatura de Ingeniería de Sistemas (ISIS) → Centro de Estudios de Ingeniería de Software  
+Algoritmos y Estructuras de Datos (AYED-1 LEC y AYED-101 LAB), 2024-1, como estudiante · Centro de Estudios de Ingeniería de Software  
+Diseño de Datos y Algoritmos (DDYA), 2025-2 y 2026-2, como monitor · Centro de Estudios en Ingeniería de Software y Ciencias de la Computación  
+Decanatura de Ingeniería de Sistemas (ISIS)  
 Ingeniería de Sistemas  
 Escuela Colombiana de Ingeniería Julio Garavito  
 
