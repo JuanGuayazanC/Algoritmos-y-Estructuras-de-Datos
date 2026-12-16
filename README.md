@@ -1,144 +1,142 @@
-# Algoritmos y Estructuras de Datos (AYED)
+# Algoritmos y Estructuras de Datos (AYED) · Diseño de Datos y Algoritmos (DDYA)
 
-Material de apoyo del curso organizado por tema: arenas, controles de lectura, informes, laboratorios, parciales, preparciales, prácticas en clase, recursos y el proyecto.
+Agrupa las actividades del curso, organizadas por tema: arenas, controles de lectura, laboratorios, talleres, parciales, ejemplos de clase, autoestudios y el proyecto.
 
 Cada submódulo es un repositorio independiente con su propio historial de commits y README. Para saber cómo aprovechar este repositorio, ver [Cómo usar este repositorio](#cómo-usar-este-repositorio).
 
 ## Autor
 
-[JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
-Escuela Colombiana de Ingeniería Julio Garavito
+SEBASTIÁN CAMILO MARTÍNEZ REYES (DDYA)  
+* [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
 
-Estudiante del curso en 2024-1, cuando se llamaba Algoritmos y Estructuras de Datos (AYED), y monitor de Diseño de Datos y Algoritmos (DDYA) en 2025-2 y 2026-2. Con la renovación del plan de estudios la materia pasó de AYED a DDYA; por eso conviven en este repositorio los sufijos `-AYED` (2024-1) y `-DDYA` (plan nuevo).
+Algoritmos y Estructuras de Datos (AYED-1 LEC y AYED-101 LAB), 2024-1, como estudiante  
+Diseño de Datos y Algoritmos (DDYA), 2025-2 y 2026-2, como monitor  
+Decanatura de Ingeniería de Sistemas (ISIS) → Centro de Estudios de Ingeniería de Software  
+Ingeniería de Sistemas  
+Escuela Colombiana de Ingeniería Julio Garavito  
 
 ## Estructura del proyecto
 
 ```
-Algoritmos-y-Estructuras-de-Datos/
-├── 00_Fundamentos_de_Programacion/
-│   ├── Area-de-Efecto-en-Matriz-AYED/
-│   ├── Clase-Estudiante-AYED/
-│   ├── Decoding-the-Message-AYED/
-│   ├── Decoding-the-Message-Cascaron-DDYA/
-│   ├── Encapsulamiento-Estudiante-DDYA/
-│   ├── Introduccion-a-Jupyter-DDYA/
-│   ├── Numeros-Primos-AYED/
-│   ├── Estructuras-Basicas-Python-DDYA/
-│   └── Fundamentos-de-Python-DDYA/
-├── 01_Analisis_y_Estrategia_Incremental/
-│   ├── Analisis-de-Complejidad-AYED/
-│   ├── Estrategia-Incremental-DDYA/
-│   ├── Insertion-Sort-AYED/
-│   ├── Insertion-Sort-Descendente-AYED/
-│   ├── Insertion-Sort-Estrategia-Incremental-DDYA/
-│   └── Invariantes-y-Analisis-Asintotico-DDYA/
-├── 02_Recursion/
-│   ├── Busqueda-Binaria-Recursiva-DDYA/
-│   ├── Digitos-Pares-Recursivo-DDYA/
-│   ├── Recursion-DDYA/
-│   ├── Recursion-sobre-Arreglos-AYED/
-│   ├── Seleccion-Recursivo-DDYA/
-│   ├── Recursion-AYED/
-│   └── The-Power-Sum-AYED/
-├── 03_Dividir_y_Conquistar/
-│   ├── Dividir-y-Conquistar-DDYA/
-│   ├── Dividir-y-Conquistar-AYED/
-│   ├── Teorema-Maestro-Contar-Mayores-DDYA/
-│   ├── Merge-Sort-vs-Insertion-Sort-DDYA/
-│   └── Divide-y-Venceras-AYED/
-├── 04_Programacion_Dinamica/
-│   ├── Programacion-Dinamica-DDYA/
-│   ├── Cut-Rod-Memorizado-DDYA/
-│   ├── Fibonacci-AYED/
-│   ├── Fibonacci-Memorizado-DDYA/
-│   ├── Memorizacion-DDYA/
-│   └── Power-Sum-Recursivo-y-Memorizado-AYED/
-├── 05_Estructuras_Lineales/
-│   ├── Estructuras-Lineales-DDYA/
-│   ├── Control-Estructuras-Lineales-AYED/
-│   ├── Listas-Enlazadas-DDYA/
-│   ├── Lista-Enlazada-Basica-AYED/
-│   ├── Lista-Enlazada-con-Reversa-y-Union-AYED/
-│   ├── Listas-Pilas-y-Colas-Enlazadas-AYED/
-│   ├── Estructuras-Enlazadas-AYED/
-│   ├── Parentesis-Balanceados-AYED/
-│   └── Throwing-Cards-Away-AYED/
-├── 06_Arboles/
-│   ├── Arbol-Binario-AYED/
-│   ├── Arboles-con-Rotacion-AYED/
-│   ├── Estructuras-Jerarquicas-Arboles-DDYA/
-│   ├── Clase-Base-BinaryTree-DDYA/
-│   └── Arboles-Binarios-DDYA/
-├── 07_Grafos/
-│   ├── Caminos-Mas-Cortos-DDYA/
-│   ├── Grafos-DDYA/
-│   ├── Bicoloring-AYED/
-│   ├── Cableado-de-Oficinas-DDYA/
-│   ├── Grafos-Adyacencia-y-Recorridos-AYED/
-│   └── Grafos-BFS-DFS-y-Bellman-Ford-AYED/
-├── 08_Montones_y_Colas_de_Prioridad/
-│   ├── Monton-Binario-y-Cola-de-Prioridad-DDYA/
-│   ├── Error-en-el-Monton-DDYA/
-│   ├── Heap-AYED/
-│   ├── Montones-y-Colas-de-Prioridad-DDYA/
-│   └── Montones-Binarios-AYED/
-├── 09_Tablas_Hash_y_Conjuntos_Disyuntos/
-│   ├── Caracter-Frecuente-y-Palindromo-AYED/
-│   ├── Caracter-Mas-Frecuente-en-Cadena-AYED/
-│   ├── Conexiones-AYED/
-│   ├── Tablas-Hash-y-Conjuntos-Disyuntos-DDYA/
-│   ├── Disjoint-Sets-AYED/
-│   ├── Hash-Tables-AYED/
-│   ├── HashTable-y-Disjuntos-AYED/
-│   └── Snipping-Tool-Print-Job-AYED/
-├── 10_Proyecto/
-│   └── Patinaje-AYED/
-└── 11_Evaluaciones_Integradoras/
-    ├── Formato-de-Soluciones-DDYA/
-    └── Freckles-DDYA/
+📦 Algoritmos-y-Estructuras-de-Datos
+ ┣ 📂 00_Fundamentos_de_Programacion/               # Fundamentos de programación
+ ┃ ┣ 🔗 Area-de-Efecto-en-Matriz-AYED               # Práctica en clase: Buscaminas
+ ┃ ┣ 🔗 Clase-Estudiante-AYED                       # Práctica en clase: Clase Estudiante
+ ┃ ┣ 🔗 Decoding-the-Message-AYED                   # Laboratorio: Decoding the Message
+ ┃ ┣ 🔗 Numeros-Primos-AYED                         # Preparcial: Generador de los primeros N números primos
+ ┃ ┣ 🔗 Decoding-the-Message-Cascaron-DDYA          # Ejemplo de clase: Cascarón de entrada y salida del problema de aren…
+ ┃ ┣ 🔗 Encapsulamiento-Estudiante-DDYA             # Ejemplo de clase: Encapsulamiento
+ ┃ ┣ 🔗 Estructuras-Basicas-Python-DDYA             # Taller: Estructuras básicas en Python
+ ┃ ┣ 🔗 Fundamentos-de-Python-DDYA                  # Taller: Fundamentos y programación en Python
+ ┃ ┗ 🔗 Introduccion-a-Jupyter-DDYA                 # Laboratorio: Introducción al curso y al uso de notebooks de Ju…
+ ┣ 📂 01_Analisis_y_Estrategia_Incremental/         # Análisis de algoritmos y estrategia incremental
+ ┃ ┣ 🔗 Analisis-de-Complejidad-AYED                # Práctica en clase: Análisis de complejidad
+ ┃ ┣ 🔗 Insertion-Sort-AYED                         # Práctica en clase: Insertion Sort clásico en orden ascendente
+ ┃ ┣ 🔗 Insertion-Sort-Descendente-AYED             # Control de lectura: Órdenes de crecimiento
+ ┃ ┣ 🔗 Estrategia-Incremental-DDYA                 # Autoestudio: Estrategia incremental y análisis asintótico
+ ┃ ┣ 🔗 Insertion-Sort-Estrategia-Incremental-DDYA  # Ejemplo de clase: Insertion Sort construido
+ ┃ ┗ 🔗 Invariantes-y-Analisis-Asintotico-DDYA      # Taller: Invariantes y análisis asintótico
+ ┣ 📂 02_Recursion/                                 # Recursión
+ ┃ ┣ 🔗 Recursion-AYED                              # Informe: Taller de recursión
+ ┃ ┣ 🔗 Recursion-sobre-Arreglos-AYED               # Control de lectura: Recursión sobre arreglos
+ ┃ ┣ 🔗 The-Power-Sum-AYED                          # Arena: The Power Sum
+ ┃ ┣ 🔗 Busqueda-Binaria-Recursiva-DDYA             # Ejemplo de clase: Búsqueda binaria recursiva sobre un arreglo orden…
+ ┃ ┣ 🔗 Digitos-Pares-Recursivo-DDYA                # Ejercicio de refuerzo: Recursión
+ ┃ ┣ 🔗 Recursion-DDYA                              # Laboratorio: Recursión
+ ┃ ┗ 🔗 Seleccion-Recursivo-DDYA                    # Ejemplo de clase: Selection Sort escrito de forma recursiva
+ ┣ 📂 03_Dividir_y_Conquistar/                      # Dividir y conquistar
+ ┃ ┣ 🔗 Divide-y-Venceras-AYED                      # Parcial: Problemas del parcial sobre recursión
+ ┃ ┣ 🔗 Dividir-y-Conquistar-AYED                   # Laboratorio: Dividir y conquistar
+ ┃ ┣ 🔗 Dividir-y-Conquistar-DDYA                   # Autoestudio: Dividir y conquistar
+ ┃ ┣ 🔗 Merge-Sort-vs-Insertion-Sort-DDYA           # Ejemplo de clase: Merge Sort comparado
+ ┃ ┗ 🔗 Teorema-Maestro-Contar-Mayores-DDYA         # Ejercicio de refuerzo: Complejidad de contar_mayores
+ ┣ 📂 04_Programacion_Dinamica/                     # Programación dinámica
+ ┃ ┣ 🔗 Fibonacci-AYED                              # Práctica en clase: Cálculo de la secuencia de Fibonacci
+ ┃ ┣ 🔗 Power-Sum-Recursivo-y-Memorizado-AYED       # Práctica en clase: Power Sum
+ ┃ ┣ 🔗 Cut-Rod-Memorizado-DDYA                     # Ejemplo de clase: Cut Rod
+ ┃ ┣ 🔗 Fibonacci-Memorizado-DDYA                   # Ejemplo de clase: Fibonacci recursivo y su versión
+ ┃ ┣ 🔗 Memorizacion-DDYA                           # Laboratorio: Programación dinámica y memorización
+ ┃ ┗ 🔗 Programacion-Dinamica-DDYA                  # Autoestudio: Programación dinámica
+ ┣ 📂 05_Estructuras_Lineales/                      # Estructuras lineales
+ ┃ ┣ 🔗 Control-Estructuras-Lineales-AYED           # Control de lectura: Estructuras lineales
+ ┃ ┣ 🔗 Estructuras-Enlazadas-AYED                  # Parcial: Problemas del parcial resueltos
+ ┃ ┣ 🔗 Lista-Enlazada-Basica-AYED                  # Arena: Lista enlazada simple
+ ┃ ┣ 🔗 Lista-Enlazada-con-Reversa-y-Union-AYED     # Práctica en clase: Lista doblemente enlazada
+ ┃ ┣ 🔗 Listas-Pilas-y-Colas-Enlazadas-AYED         # Práctica en clase: Listas
+ ┃ ┣ 🔗 Parentesis-Balanceados-AYED                 # Arena: Paréntesis Balanceados
+ ┃ ┣ 🔗 Throwing-Cards-Away-AYED                    # Arena: Throwing Cards Away
+ ┃ ┣ 🔗 Estructuras-Lineales-DDYA                   # Autoestudio: Estructuras lineales
+ ┃ ┗ 🔗 Listas-Enlazadas-DDYA                       # Laboratorio: Listas enlazadas
+ ┣ 📂 06_Arboles/                                   # Árboles
+ ┃ ┣ 🔗 Arbol-Binario-AYED                          # Práctica en clase: Árbol binario
+ ┃ ┣ 🔗 Arboles-con-Rotacion-AYED                   # Práctica en clase: Árboles AVL
+ ┃ ┣ 🔗 Arboles-Binarios-DDYA                       # Control de lectura: Árboles binarios
+ ┃ ┣ 🔗 Clase-Base-BinaryTree-DDYA                  # Código base: Clase BinaryTree entregada en clase
+ ┃ ┗ 🔗 Estructuras-Jerarquicas-Arboles-DDYA        # Autoestudio: Estructuras jerárquicas
+ ┣ 📂 07_Grafos/                                    # Grafos
+ ┃ ┣ 🔗 Bicoloring-AYED                             # Arena: Bicoloring
+ ┃ ┣ 🔗 Grafos-Adyacencia-y-Recorridos-AYED         # Laboratorio: Grafos
+ ┃ ┣ 🔗 Grafos-BFS-DFS-y-Bellman-Ford-AYED          # Práctica en clase: Grafos
+ ┃ ┣ 🔗 Cableado-de-Oficinas-DDYA                   # Ejercicio de refuerzo: Cableado de oficinas
+ ┃ ┣ 🔗 Caminos-Mas-Cortos-DDYA                     # Autoestudio: Caminos más cortos desde un origen (SSSP) en graf…
+ ┃ ┗ 🔗 Grafos-DDYA                                 # Autoestudio: Grafos
+ ┣ 📂 08_Montones_y_Colas_de_Prioridad/             # Montones y colas de prioridad
+ ┃ ┣ 🔗 Heap-AYED                                   # Arena: Heap 2
+ ┃ ┣ 🔗 Montones-Binarios-AYED                      # Laboratorio: Montones binarios
+ ┃ ┣ 🔗 Error-en-el-Monton-DDYA                     # Ejercicio de refuerzo: Detectar el error en tres versiones de operacione…
+ ┃ ┣ 🔗 Monton-Binario-y-Cola-de-Prioridad-DDYA     # Control de lectura: Montón binario y cola de prioridad
+ ┃ ┗ 🔗 Montones-y-Colas-de-Prioridad-DDYA          # Laboratorio: Montones binarios y colas de prioridad
+ ┣ 📂 09_Tablas_Hash_y_Conjuntos_Disyuntos/         # Tablas hash y conjuntos disyuntos
+ ┃ ┣ 🔗 Caracter-Frecuente-y-Palindromo-AYED        # Laboratorio: Ejercicios de calentamiento
+ ┃ ┣ 🔗 Caracter-Mas-Frecuente-en-Cadena-AYED       # Práctica en clase: Carácter más frecuente en una cadena
+ ┃ ┣ 🔗 Conexiones-AYED                             # Arena: Conexiones de red
+ ┃ ┣ 🔗 Disjoint-Sets-AYED                          # Recurso: Implementación de referencia de conjuntos disjunt…
+ ┃ ┣ 🔗 Hash-Tables-AYED                            # Recurso: Implementación de referencia de tablas hash
+ ┃ ┣ 🔗 HashTable-y-Disjuntos-AYED                  # Laboratorio: Tablas hash
+ ┃ ┣ 🔗 Snipping-Tool-Print-Job-AYED                # Arena: Snipping Tool Print Job
+ ┃ ┗ 🔗 Tablas-Hash-y-Conjuntos-Disyuntos-DDYA      # Control de lectura: Tablas hash y conjuntos disyuntos
+ ┣ 📂 10_Proyecto/                                  # Proyecto del curso
+ ┃ ┗ 🔗 Patinaje-AYED                               # Ejercicio: Gestión de la inscripción de patinadores por moda…
+ ┗ 📂 11_Evaluaciones_Integradoras/                 # Evaluaciones que integran varios temas
+   ┣ 🔗 Formato-de-Soluciones-DDYA                  # Plantilla: Formato para presentar las soluciones de las acti…
+   ┗ 🔗 Freckles-DDYA                               # Parcial: Parcial final del curso
 ```
 
 ## Temas del curso
 
-- Análisis de complejidad algorítmica (temporal y espacial).
-- Recursión: casos base, recursión de cola, ramificación y poda.
-- Dividir y conquistar (merge sort, conjetura de Collatz).
-- Estructuras lineales: listas simplemente y doblemente enlazadas, pilas y colas.
-- Estructuras jerárquicas: árboles binarios, árboles balanceados por rotación.
-- Grafos: representación por matriz/lista de adyacencia, recorridos BFS y DFS, caminos más cortos (Bellman-Ford).
-- Tablas hash y manejo de colisiones (encadenamiento, búsqueda binaria, redimensionamiento).
-- Montículos binarios (heaps) y heapsort.
-- Conjuntos disjuntos (Disjoint Sets / Union-Find).
+El curso enseña a diseñar algoritmos y a escoger la estructura de datos adecuada, midiendo su costo:
+
+- Análisis de complejidad y estrategia incremental.
+- Recursión.
+- Dividir y conquistar.
+- Programación dinámica y memorización.
+- Estructuras lineales: listas enlazadas, pilas y colas.
+- Árboles binarios y árboles balanceados por rotación.
+- Grafos: representación, recorridos BFS y DFS, y caminos más cortos.
+- Montones binarios y colas de prioridad.
+- Tablas hash y conjuntos disyuntos.
 
 ## Cosas a tener en cuenta
 
-- Cada repositorio corresponde a una actividad puntual (arena, control de lectura, informe, laboratorio, parcial, preparcial o práctica en clase); el tipo de actividad está indicado en la descripción de cada repositorio, no en su nombre.
-- Cuando dos archivos eran versiones sucesivas de un mismo ejercicio (el segundo extendía al primero con nueva funcionalidad), se conservaron en un solo repositorio con dos commits secuenciales para mantener la trazabilidad de esa evolución, en vez de crear repositorios separados.
-- El proyecto del curso (`Patinaje-AYED`) tiene una estructura de README distinta a la del resto de actividades académicas, ya que corresponde a un proyecto de software y no a una entrega puntual.
+- Con la renovación del plan de estudios, la materia pasó de AYED a DDYA. Los repositorios `-AYED` son de 2024-1, cuando la cursé; los `-DDYA` son del plan nuevo, de 2025-2 y 2026-2, cuando fui monitor.
+- Las carpetas siguen el orden de los temas del curso. Cada una tiene su propio `README.md`, que lista sus actividades con el tipo y el semestre.
+- Cada actividad vive en su propio repositorio; el tipo de actividad está en la descripción de cada repositorio (`TIPO · descripción.`), no en su nombre.
+- Los enunciados y el código base de los repositorios `-DDYA` son del profesor y se publican con su autorización.
+- Cuando dos archivos eran versiones sucesivas de un mismo ejercicio, se conservan en un solo repositorio con dos commits, para mantener la evolución.
 
 ## Herramientas
 
-- Python 3
-- Lectura de entrada estándar (`stdin`) para la resolución de problemas de jueces en línea (arenas)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-## Profesor
-
-Sebastian Camilo Martinez Reyes.
+- **Python 3:** todas las actividades, incluida la lectura de la entrada estándar en los problemas de arena.
+- **Jupyter Notebook:** laboratorios, talleres y autoestudios de DDYA.
 
 ## Cómo usar este repositorio
 
-Este repositorio no contiene código directamente: es una colección de repositorios independientes, uno por actividad, organizados por tema (`00_Fundamentos_de_Programacion/`, `01_Analisis_y_Estrategia_Incremental/`, … `11_Evaluaciones_Integradoras/`). Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
+Este repositorio no contiene código directamente: es una colección de repositorios independientes, uno por actividad, organizados por tema. Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
 
-- **Para estudiar un tema**: entra a su carpeta; el README de cada tema lista las actividades y su tipo.
-- **Para consultar una actividad puntual**: entra directamente a su carpeta en GitHub (o navega el submódulo) y revisa su propio README.
-- **Para tener todo el contenido en tu máquina**:
+> [!TIP]
+> En GitHub, al entrar a la carpeta de una actividad se abre su repositorio, con su propio README.
 
-```bash
-git clone --recurse-submodules https://github.com/JuanGuayazanC/Algoritmos-y-Estructuras-de-Datos.git
-```
-
-Si ya clonaste el repositorio sin submódulos:
-
-```bash
-git submodule update --init --recursive
-```
+> [!NOTE]
+> Todas las actividades están en repositorios privados. Sin acceso, sus carpetas aparecen pero no se pueden abrir.
