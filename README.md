@@ -4,16 +4,15 @@ Agrupa las actividades del curso, organizadas por tema: arenas, controles de lec
 
 Cada submódulo es un repositorio independiente con su propio historial de commits y README. Para saber cómo aprovechar este repositorio, ver [Cómo usar este repositorio](#cómo-usar-este-repositorio).
 
-## Autor
+## Sobre la materia
 
-SEBASTIÁN CAMILO MARTÍNEZ REYES  
-* [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
-
-Algoritmos y Estructuras de Datos (AYED-1 LEC y AYED-101 LAB), 2024-1, como estudiante · Centro de Estudios de Ingeniería de Software  
-Diseño de Datos y Algoritmos (DDYA), 2025-2 y 2026-2, como monitor · Centro de Estudios en Ingeniería de Software y Ciencias de la Computación  
+**Algoritmos y Estructuras de Datos (AYED)** → Centro de Estudios de Ingeniería de Software (como estudiante)  
+**Diseño de Datos y Algoritmos (DDYA)** → Centro de Estudios en Ingeniería de Software y Ciencias de la Computación (como monitor)  
 Decanatura de Ingeniería de Sistemas (ISIS)  
-Ingeniería de Sistemas  
-Escuela Colombiana de Ingeniería Julio Garavito  
+Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
+
+**Profesor:** SEBASTIÁN CAMILO MARTÍNEZ REYES  
+**Mantenido por:** [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
 
 ## Estructura del proyecto
 
@@ -120,7 +119,6 @@ El curso enseña a diseñar algoritmos y a escoger la estructura de datos adecua
 
 - Con la renovación del plan de estudios, la materia pasó de AYED a DDYA. Los repositorios `-AYED` son de 2024-1, cuando la cursé; los `-DDYA` son del plan nuevo, de 2025-2 y 2026-2, cuando fui monitor.
 - Las carpetas siguen el orden de los temas del curso. Cada una tiene su propio `README.md`, que lista sus actividades con el tipo y el semestre.
-- Cada actividad vive en su propio repositorio; el tipo de actividad está en la descripción de cada repositorio (`TIPO · descripción.`), no en su nombre.
 - Los enunciados y el código base de los repositorios `-DDYA` son del profesor y se publican con su autorización.
 - Cuando dos archivos eran versiones sucesivas de un mismo ejercicio, se conservan en un solo repositorio con dos commits, para mantener la evolución.
 
