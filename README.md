@@ -6,9 +6,12 @@ Cada submódulo es un repositorio independiente con su propio historial de commi
 
 ## Sobre la materia
 
-**Algoritmos y Estructuras de Datos (AYED)** → Centro de Estudios de Ingeniería de Software (como estudiante)  
-**Diseño de Datos y Algoritmos (DDYA)** → Centro de Estudios en Ingeniería de Software y Ciencias de la Computación (como monitor)  
-Decanatura de Ingeniería de Sistemas (ISIS)  
+**Algoritmos y Estructuras de Datos (AYED)**, como estudiante  
+Decanatura de Ingeniería de Sistemas (ISIS) → Centro de Estudios de Ingeniería de Software
+
+**Diseño de Datos y Algoritmos (DDYA)**, como monitor  
+Decanatura de Ingeniería de Sistemas (ISIS) → Centro de Estudios en Ingeniería de Software y Ciencias de la Computación
+
 Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
 
 **Profesor:** SEBASTIÁN CAMILO MARTÍNEZ REYES  
@@ -125,9 +128,14 @@ El curso enseña a diseñar algoritmos y a escoger la estructura de datos adecua
 
 ## Herramientas
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" alt="Logo de Python" title="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" width="60" alt="Logo de PyCharm" title="PyCharm" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="60" alt="Logo de Jupyter" title="Jupyter" />
+</p>
 
 - **Python 3:** todas las actividades, incluida la lectura de la entrada estándar en los problemas de arena.
+- **PyCharm:** editor en el que se programaron las actividades de AYED.
 - **Jupyter Notebook:** laboratorios, talleres y autoestudios de DDYA.
 
 ## Cómo usar este repositorio
@@ -137,5 +145,8 @@ Este repositorio no contiene código directamente: es una colección de reposito
 > [!TIP]
 > En GitHub, al entrar a la carpeta de una actividad se abre su repositorio, con su propio README.
 
-> [!NOTE]
-> Todas las actividades están en repositorios privados. Sin acceso, sus carpetas aparecen pero no se pueden abrir.
+## Acceso y aportes
+
+Si quieres ver las actividades o contribuir, [abre un issue](https://github.com/JuanGuayazanC/Algoritmos-y-Estructuras-de-Datos/issues/new) en este repositorio.
+
+Explora, estudia y colabora. 🌱
