@@ -69,6 +69,7 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
  ┃ ┗ 🔗 Listas-Enlazadas-DDYA                       # Laboratorio: Listas enlazadas
  ┣ 📂 06_Arboles/                                   # Árboles
  ┃ ┣ 🔗 Arbol-Binario-AYED                          # Práctica en clase: Árbol binario
+ ┃ ┣ 🔗 Arbol-Binario-Recursivo-AYED                # Recurso: Árbol binario recursivo con factor de balance
  ┃ ┣ 🔗 Arboles-con-Rotacion-AYED                   # Práctica en clase: Árboles AVL
  ┃ ┣ 🔗 Arboles-Binarios-DDYA                       # Control de lectura: Árboles binarios
  ┃ ┣ 🔗 Clase-Base-BinaryTree-DDYA                  # Código base: Clase BinaryTree entregada en clase

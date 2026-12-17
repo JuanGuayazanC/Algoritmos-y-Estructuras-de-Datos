@@ -241,3 +241,6 @@
 [submodule "07_Grafos/Cableado-de-Oficinas-DDYA"]
 	path = 07_Grafos/Cableado-de-Oficinas-DDYA
 	url = https://github.com/JuanGuayazanC/Cableado-de-Oficinas-DDYA.git
+[submodule "06_Arboles/Arbol-Binario-Recursivo-AYED"]
+	path = 06_Arboles/Arbol-Binario-Recursivo-AYED
+	url = https://github.com/JuanGuayazanC/Arbol-Binario-Recursivo-AYED.git
