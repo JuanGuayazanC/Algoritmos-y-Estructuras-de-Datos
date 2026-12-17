@@ -1,11 +1,7 @@
 # Proyecto del curso
 
-Material de apoyo sobre este tema. Cada actividad es un repositorio independiente con su propio README. Los repositorios `-AYED` corresponden al curso cuando se llamaba Algoritmos y Estructuras de Datos; los `-DDYA`, al plan nuevo (Diseño de Datos y Algoritmos).
+Proyecto desarrollado cuando la materia se llamaba Algoritmos y Estructuras de Datos (AYED). Es un repositorio independiente con su propio README.
 
-## Actividades resueltas
-
-Actividades del curso (cuando se llamaba AYED).
-
-| Actividad | Tipo | Semestre |
+| Proyecto | Qué hace | Semestre |
 |---|---|---|
-| [Patinaje](Patinaje-AYED) | Proyecto | 2024-1 |
+| [Patinaje](Patinaje-AYED) | Inscripción de patinadores por modalidad, con el cálculo del precio según protecciones, hidratantes y servicios. | 2024-1 |

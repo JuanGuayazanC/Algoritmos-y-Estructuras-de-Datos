@@ -99,7 +99,7 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
  ┃ ┣ 🔗 Snipping-Tool-Print-Job-AYED                # Arena: Snipping Tool Print Job
  ┃ ┗ 🔗 Tablas-Hash-y-Conjuntos-Disyuntos-DDYA      # Control de lectura: Tablas hash y conjuntos disyuntos
  ┣ 📂 10_Proyecto/                                  # Proyecto del curso
- ┃ ┗ 🔗 Patinaje-AYED                               # Ejercicio: Gestión de la inscripción de patinadores por moda…
+ ┃ ┗ 🔗 Patinaje-AYED                               # Proyecto: inscripción de patinadores y cálculo del precio
  ┗ 📂 11_Evaluaciones_Integradoras/                 # Evaluaciones que integran varios temas
    ┣ 🔗 Formato-de-Soluciones-DDYA                  # Plantilla: Formato para presentar las soluciones de las acti…
    ┗ 🔗 Freckles-DDYA                               # Parcial: Parcial final del curso
