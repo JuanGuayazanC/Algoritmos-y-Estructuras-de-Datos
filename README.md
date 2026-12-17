@@ -39,7 +39,7 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
  ┣ 📂 02_Recursion/                                 # Recursión
  ┃ ┣ 🔗 Recursion-AYED                              # Informe: Taller de recursión
  ┃ ┣ 🔗 Recursion-sobre-Arreglos-AYED               # Control de lectura: Recursión sobre arreglos
- ┃ ┣ 🔗 The-Power-Sum-AYED                          # Arena: The Power Sum
+ ┃ ┣ 🔗 The-Power-Sum-AYED                          # Arena G2102, problema C: The Power Sum
  ┃ ┣ 🔗 Busqueda-Binaria-Recursiva-DDYA             # Ejemplo de clase: Búsqueda binaria recursiva sobre un arreglo orden…
  ┃ ┣ 🔗 Digitos-Pares-Recursivo-DDYA                # Ejercicio de refuerzo: Recursión
  ┃ ┣ 🔗 Recursion-DDYA                              # Laboratorio: Recursión
@@ -63,8 +63,8 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
  ┃ ┣ 🔗 Lista-Enlazada-Basica-AYED                  # Arena: Lista enlazada simple
  ┃ ┣ 🔗 Lista-Enlazada-con-Reversa-y-Union-AYED     # Práctica en clase: Lista doblemente enlazada
  ┃ ┣ 🔗 Listas-Pilas-y-Colas-Enlazadas-AYED         # Práctica en clase: Listas
- ┃ ┣ 🔗 Parentesis-Balanceados-AYED                 # Arena: Paréntesis Balanceados
- ┃ ┣ 🔗 Throwing-Cards-Away-AYED                    # Arena: Throwing Cards Away
+ ┃ ┣ 🔗 Parentesis-Balanceados-AYED                 # Arena ED2, problema C: Paréntesis Balanceados
+ ┃ ┣ 🔗 Throwing-Cards-Away-AYED                    # Arena ED2, problema B: Throwing Cards Away
  ┃ ┣ 🔗 Estructuras-Lineales-DDYA                   # Autoestudio: Estructuras lineales
  ┃ ┗ 🔗 Listas-Enlazadas-DDYA                       # Laboratorio: Listas enlazadas
  ┣ 📂 06_Arboles/                                   # Árboles
@@ -75,21 +75,21 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
  ┃ ┣ 🔗 Clase-Base-BinaryTree-DDYA                  # Código base: Clase BinaryTree entregada en clase
  ┃ ┗ 🔗 Estructuras-Jerarquicas-Arboles-DDYA        # Autoestudio: Estructuras jerárquicas
  ┣ 📂 07_Grafos/                                    # Grafos
- ┃ ┣ 🔗 Bicoloring-AYED                             # Arena: Bicoloring
+ ┃ ┣ 🔗 Bicoloring-AYED                             # Arena T3A01, problema A: Bicoloring
  ┃ ┣ 🔗 Grafos-Adyacencia-y-Recorridos-AYED         # Laboratorio: Grafos
  ┃ ┣ 🔗 Grafos-BFS-DFS-y-Bellman-Ford-AYED          # Práctica en clase: Grafos
  ┃ ┣ 🔗 Cableado-de-Oficinas-DDYA                   # Ejercicio de refuerzo: Cableado de oficinas
  ┃ ┣ 🔗 Caminos-Mas-Cortos-DDYA                     # Autoestudio: Caminos más cortos desde un origen (SSSP) en graf…
  ┃ ┗ 🔗 Grafos-DDYA                                 # Autoestudio: Grafos
  ┣ 📂 08_Montones_y_Colas_de_Prioridad/             # Montones y colas de prioridad
- ┃ ┣ 🔗 Heap-AYED                                   # Arena: Heap 2
+ ┃ ┣ 🔗 Heap-AYED                                   # Arena T3A01, problema D: Heap 2
  ┃ ┣ 🔗 Montones-Binarios-AYED                      # Laboratorio: Montones binarios
  ┃ ┣ 🔗 Error-en-el-Monton-DDYA                     # Ejercicio de refuerzo: Detectar el error en tres versiones de operacione…
  ┃ ┣ 🔗 Monton-Binario-y-Cola-de-Prioridad-DDYA     # Control de lectura: Montón binario y cola de prioridad
  ┃ ┗ 🔗 Montones-y-Colas-de-Prioridad-DDYA          # Laboratorio: Montones binarios y colas de prioridad
  ┣ 📂 09_Tablas_Hash_y_Conjuntos_Disyuntos/         # Tablas hash y conjuntos disyuntos
  ┃ ┣ 🔗 Caracter-Mas-Frecuente-en-Cadena-AYED       # Práctica en clase: Carácter más frecuente en una cadena
- ┃ ┣ 🔗 Conexiones-AYED                             # Arena: Conexiones de red
+ ┃ ┣ 🔗 Conexiones-AYED                             # Arena T3A01, problema K: Conexiones de red
  ┃ ┣ 🔗 Disjoint-Sets-AYED                          # Recurso: Implementación de referencia de conjuntos disjunt…
  ┃ ┣ 🔗 Hash-Tables-AYED                            # Recurso: Implementación de referencia de tablas hash
  ┃ ┣ 🔗 HashTable-y-Disjuntos-AYED                  # Laboratorio: Tablas hash
