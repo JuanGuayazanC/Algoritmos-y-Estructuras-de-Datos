@@ -51,7 +51,7 @@
 	url = https://github.com/JuanGuayazanC/Dividir-y-Conquistar-AYED.git
 	branch = main
 [submodule "Laboratorios/Caracter-Frecuente-y-Palindromo-AYED"]
-	path = 09_Tablas_Hash_y_Conjuntos_Disyuntos/Caracter-Frecuente-y-Palindromo-AYED
+	path = 00_Fundamentos_de_Programacion/Caracter-Frecuente-y-Palindromo-AYED
 	url = https://github.com/JuanGuayazanC/Caracter-Frecuente-y-Palindromo-AYED.git
 	branch = main
 [submodule "Laboratorios/Decoding-the-Message-AYED"]

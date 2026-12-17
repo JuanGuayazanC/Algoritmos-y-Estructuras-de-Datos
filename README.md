@@ -20,6 +20,7 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
 📦 Algoritmos-y-Estructuras-de-Datos
  ┣ 📂 00_Fundamentos_de_Programacion/               # Fundamentos de programación
  ┃ ┣ 🔗 Area-de-Efecto-en-Matriz-AYED               # Práctica en clase: Buscaminas
+ ┃ ┣ 🔗 Caracter-Frecuente-y-Palindromo-AYED        # Laboratorio: Sparring de la semana 1
  ┃ ┣ 🔗 Clase-Estudiante-AYED                       # Práctica en clase: Clase Estudiante
  ┃ ┣ 🔗 Decoding-the-Message-AYED                   # Laboratorio: Decoding the Message
  ┃ ┣ 🔗 Numeros-Primos-AYED                         # Preparcial: Generador de los primeros N números primos
@@ -86,7 +87,6 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
  ┃ ┣ 🔗 Monton-Binario-y-Cola-de-Prioridad-DDYA     # Control de lectura: Montón binario y cola de prioridad
  ┃ ┗ 🔗 Montones-y-Colas-de-Prioridad-DDYA          # Laboratorio: Montones binarios y colas de prioridad
  ┣ 📂 09_Tablas_Hash_y_Conjuntos_Disyuntos/         # Tablas hash y conjuntos disyuntos
- ┃ ┣ 🔗 Caracter-Frecuente-y-Palindromo-AYED        # Laboratorio: Ejercicios de calentamiento
  ┃ ┣ 🔗 Caracter-Mas-Frecuente-en-Cadena-AYED       # Práctica en clase: Carácter más frecuente en una cadena
  ┃ ┣ 🔗 Conexiones-AYED                             # Arena: Conexiones de red
  ┃ ┣ 🔗 Disjoint-Sets-AYED                          # Recurso: Implementación de referencia de conjuntos disjunt…
