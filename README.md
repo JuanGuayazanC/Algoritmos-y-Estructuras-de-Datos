@@ -54,6 +54,7 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
  ┃ ┣ 🔗 Merge-Sort-vs-Insertion-Sort-DDYA           # Ejemplo de clase: Merge Sort comparado
  ┃ ┗ 🔗 Teorema-Maestro-Contar-Mayores-DDYA         # Ejercicio de refuerzo: Complejidad de contar_mayores
  ┣ 📂 04_Programacion_Dinamica/                     # Programación dinámica
+ ┃ ┣ 🔗 Ejercicios-Programacion-Dinamica-DDYA         # Recurso: ejercicios de programación dinámica
  ┃ ┣ 🔗 Fibonacci-AYED                              # Práctica en clase: Cálculo de la secuencia de Fibonacci
  ┃ ┣ 🔗 Power-Sum-Recursivo-y-Memorizado-AYED       # Práctica en clase: Power Sum
  ┃ ┣ 🔗 Cut-Rod-Memorizado-DDYA                     # Ejemplo de clase: Cut Rod
@@ -120,6 +121,8 @@ El curso enseña a diseñar algoritmos y a escoger la estructura de datos adecua
 - Tablas hash y conjuntos disyuntos.
 
 ## Cosas a tener en cuenta
+
+- Ejercicios-Programacion-Dinamica-DDYA es de autor sin identificar.
 
 - Con la renovación del plan de estudios, la materia pasó de AYED a DDYA. Los repositorios `-AYED` son de 2024-1, cuando la cursé; los `-DDYA` son del plan nuevo, de 2025-2 y 2026-2, cuando fui monitor.
 - Las carpetas siguen el orden de los temas del curso. Cada una tiene su propio `README.md`, que lista sus actividades con el tipo y el semestre.

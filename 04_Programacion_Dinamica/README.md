@@ -17,6 +17,7 @@ Ejercicios de refuerzo y ejemplos trabajados en clase.
 
 | Actividad | Tipo | Semestre |
 |---|---|---|
+| [Ejercicios de Programacion Dinamica](Ejercicios-Programacion-Dinamica-DDYA) | Recurso | 2025-2 |
 | [Cut Rod Memorizado](Cut-Rod-Memorizado-DDYA) | Ejemplo de clase | 2026-2 |
 | [Fibonacci Memorizado](Fibonacci-Memorizado-DDYA) | Ejemplo de clase | 2026-2 |
 

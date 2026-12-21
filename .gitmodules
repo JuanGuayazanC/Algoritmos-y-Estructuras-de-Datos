@@ -244,3 +244,7 @@
 [submodule "06_Arboles/Arbol-Binario-Recursivo-AYED"]
 	path = 06_Arboles/Arbol-Binario-Recursivo-AYED
 	url = https://github.com/JuanGuayazanC/Arbol-Binario-Recursivo-AYED.git
+[submodule "04_Programacion_Dinamica/Ejercicios-Programacion-Dinamica-DDYA"]
+	path = 04_Programacion_Dinamica/Ejercicios-Programacion-Dinamica-DDYA
+	url = https://github.com/JuanGuayazanC/Ejercicios-Programacion-Dinamica-DDYA.git
+	branch = main
