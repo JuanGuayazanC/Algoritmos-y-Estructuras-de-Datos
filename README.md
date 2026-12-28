@@ -17,6 +17,13 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
 **Profesor:** SEBASTIÁN CAMILO MARTÍNEZ REYES  
 **Mantenido por:** [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
 
+## Información académica
+
+**Unidad académica:** Decanatura de Ingeniería de Sistemas (ISIS)  
+**Centro de estudios:** Ingeniería de Software / Ingeniería de Software y Ciencias de la Computación (denominaciones registradas en los materiales)  
+**Programa:** Ingeniería de Sistemas  
+**Universidad:** Escuela Colombiana de Ingeniería Julio Garavito  
+
 ## Estructura del proyecto
 
 ```
